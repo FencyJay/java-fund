@@ -5,6 +5,7 @@ public class LoginLogger {
 
   public boolean login(String username, String password) {
     System.out.println("feat branch version");
+    System.out.println("master version");
     return true;
   }
   }
